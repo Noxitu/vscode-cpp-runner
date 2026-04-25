@@ -1,0 +1,45 @@
+{
+  "name": "noxitu-cpp-runner",
+  "publisher": "noxitu",
+  "version": "1.0.0",
+  "engines": { "vscode": "^1.75.0" },
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "taskDefinitions": [
+        {
+            "type": "noxitu-cpp-runner-compilation"
+        },
+                {
+            "type": "noxitu-cpp-runner-execution"
+        }
+    ],
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "noxitu-cpp-runner",
+          "title": "C++",
+          "icon": "icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "noxitu-cpp-runner": [
+        {
+          "type": "webview",
+          "id": "noxitu-cpp-runner-webview",
+          "name": "",
+          "icon": "icon.svg"
+        },
+        {
+          "id": "noxitu-cpp-runner-badge",
+          "name": "",
+          "when": "false",
+          "icon": "icon.svg"
+        }
+      ]
+    }
+  }
+}

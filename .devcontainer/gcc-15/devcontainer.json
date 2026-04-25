@@ -1,0 +1,7 @@
+{
+  "name": "G++ 15.2",
+  "image": "gcc:15.2",
+  "features": {
+    "../common-configuration": {}
+  }
+}
